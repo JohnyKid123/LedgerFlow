@@ -1,0 +1,6 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>LedgerFlow.Core</RootNamespace>
+    <Description>Event-sourced double-entry ledger domain: money, invariants, aggregates, and replay.</Description>
+  </PropertyGroup>
+</Project>
